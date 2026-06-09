@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh auth *)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(cat)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(curl -v --connect-timeout 10 https://github.com)",
+      "Read(//c/Windows/System32/drivers/etc/**)",
+      "Bash(env)",
+      "Bash(cp /c/Windows/System32/drivers/etc/hosts /c/Windows/System32/drivers/etc/hosts.bak && echo \"backup created\")",
+      "Bash(dig @8.8.8.8 github.com +short)",
+      "Bash(nslookup github.com 8.8.8.8)",
+      "Bash(host github.com 8.8.8.8)",
+      "Bash(GIT_SSH_COMMAND=\"ssh -o UserKnownHostsFile=/dev/null\" curl -k --connect-timeout 10 https://20.205.243.166)",
+      "Bash(curl -v --connect-timeout 10 https://hming2300-sketch@20.205.243.166/hming2300-sketch/fist-project.git/info/refs?service=git-upload-pack)",
+      "Bash(curl --connect-timeout 10 --resolve github.com:443:20.205.243.166 -k https://github.com)",
+      "Bash(curl --connect-timeout 10 -H \"Host: github.com\" https://20.205.243.166)",
+      "Bash(GIT_SSL_NO_VERIFY=true curl --connect-timeout 10 https://20.205.243.166/hming2300-sketch/fist-project.git/info/refs?service=git-upload-pack)",
+      "Bash(CURL_CA_BUNDLE=\"\" curl --connect-timeout 10 https://20.205.243.166/hming2300-sketch/fist-project.git/info/refs?service=git-upload-pack)",
+      "Bash(ssh -T git@github.com -o StrictHostKeyChecking=no)"
+    ],
+    "additionalDirectories": [
+      "C:\\Windows\\System32\\drivers\\etc"
+    ]
+  }
+}
